@@ -10,3 +10,7 @@ dist/
 # Ambiente e editor
 .env
 .idea/
+
+application-local.properties
+
+.vscode/
