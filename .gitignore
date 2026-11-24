@@ -1,0 +1,12 @@
+# Java / Maven
+target/
+bin/
+*.class
+
+# Node / React
+node_modules/
+dist/
+
+# Ambiente e editor
+.env
+.idea/
